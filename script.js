@@ -20,9 +20,16 @@ function displayProjects(items) {
     const projectList = document.getElementById("projectList");
 
     items.forEach(function(project) {
+        let image = "";
+
+        if (project.title === "PocketPilot") {
+            image = '<img src="images/Picture.jpg" alt="PocketPilot budgeting application" loading="lazy">';
+        }
+
         projectList.innerHTML += `
             <article class="card">
                 <h3>${project.title}</h3>
+                ${image}
                 <p>${project.description}</p>
             </article>
         `;
@@ -30,10 +37,11 @@ function displayProjects(items) {
 }
 
 displayProjects(projectArray);
+
 // Dark and light mode
 const themeButton = document.getElementById("themeButton");
 
-themeButton.addEventListener("click", function() {
+function toggleTheme() {
     document.body.classList.toggle("dark");
 
     if (document.body.classList.contains("dark")) {
@@ -41,7 +49,9 @@ themeButton.addEventListener("click", function() {
     } else {
         themeButton.textContent = "Dark Mode";
     }
-});
+}
+
+themeButton.addEventListener("click", toggleTheme);
 
 // Mobile navigation
 const menuButton = document.getElementById("menuButton");
@@ -56,6 +66,7 @@ menuButton.addEventListener("click", function() {
         menuButton.setAttribute("aria-expanded", "false");
     }
 });
+
 const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
