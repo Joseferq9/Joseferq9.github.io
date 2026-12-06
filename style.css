@@ -28,13 +28,12 @@ section {
 }
 
 .projects {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 20px;
 }
 
 .card {
-    flex: 1 1 250px;
     background: white;
     padding: 20px;
     border-radius: 8px;
@@ -125,5 +124,10 @@ body.dark a {
         display: flex;
         flex-direction: row;
         justify-content: center;
+    }
+}
+@media (min-width: 768px) {
+    .projects {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
