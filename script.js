@@ -42,3 +42,17 @@ themeButton.addEventListener("click", function() {
         themeButton.textContent = "Dark Mode";
     }
 });
+
+// Mobile navigation
+const menuButton = document.getElementById("menuButton");
+const mainNav = document.getElementById("mainNav");
+
+menuButton.addEventListener("click", function() {
+    mainNav.classList.toggle("open");
+
+    if (mainNav.classList.contains("open")) {
+        menuButton.setAttribute("aria-expanded", "true");
+    } else {
+        menuButton.setAttribute("aria-expanded", "false");
+    }
+});
