@@ -18,7 +18,7 @@ nav a {
 }
 
 .hero {
-    background: lightblue;
+    background: lightgray;
     padding: 40px;
     text-align: center;
 }
@@ -67,4 +67,18 @@ button {
 :focus-visible {
     outline: 3px solid #0077cc;
     outline-offset: 3px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: lightgray;
 }
