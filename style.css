@@ -143,3 +143,21 @@ input[type="checkbox"] {
     width: auto;
     margin-right: 8px;
 }
+footer {
+    background: dimgray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -50px;
+}
+
+.skip-link:focus {
+    top: 0;
+    background: white;
+    color: black;
+    padding: 10px;
+}
