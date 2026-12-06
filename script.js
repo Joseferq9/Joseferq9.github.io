@@ -56,3 +56,19 @@ menuButton.addEventListener("click", function() {
         menuButton.setAttribute("aria-expanded", "false");
     }
 });
+const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    if (name.length < 2 || message.length < 10) {
+        formMessage.textContent = "Please complete the form correctly.";
+    } else {
+        formMessage.textContent = "Form completed successfully!";
+        contactForm.reset();
+    }
+});
