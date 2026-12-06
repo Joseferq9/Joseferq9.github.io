@@ -2,11 +2,11 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     background: whitesmoke;
-    color: darkgray;
+    color: black;
 }
 
 header {
-    background: darkgray;
+    background: dimgray;
     padding: 20px;
     text-align: center;
 }
@@ -56,7 +56,7 @@ input, textarea {
 }
 
 button {
-    background: darkgray;
+    background: dimgray;
     color: white;
     padding: 10px 20px;
     margin-top: 10px;
