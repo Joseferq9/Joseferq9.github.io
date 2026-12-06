@@ -1,0 +1,32 @@
+const projects = [
+    {
+        title: "PocketPilot",
+        description: "An academic group project focused on personal budgeting."
+    },
+    {
+        title: "Responsive Web Design",
+        description: "Sample project using HTML and CSS to create a responsive website."
+    },
+    {
+        title: "Interactive Website",
+        description: "Sample project using JavaScript to add interactive features."
+    }
+];
+
+const projectData = JSON.stringify(projects);
+const projectArray = JSON.parse(projectData);
+
+function displayProjects(items) {
+    const projectList = document.getElementById("projectList");
+
+    items.forEach(function(project) {
+        projectList.innerHTML += `
+            <article class="card">
+                <h3>${project.title}</h3>
+                <p>${project.description}</p>
+            </article>
+        `;
+    });
+}
+
+displayProjects(projectArray);
